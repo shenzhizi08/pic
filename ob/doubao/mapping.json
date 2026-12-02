@@ -1,0 +1,17 @@
+{
+  "images": {
+    "https://aka.doubaocdn.com/s/I9F4Y6cOUJ": {
+      "github_path": "ob/doubao/94b16133f3c83a73da8990566f72195693609a14b432398dd8fe66784c0374cb.jpg",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/94b16133f3c83a73da8990566f72195693609a14b432398dd8fe66784c0374cb.jpg",
+      "sha256": "94b16133f3c83a73da8990566f72195693609a14b432398dd8fe66784c0374cb",
+      "size": 95637
+    },
+    "https://aka.doubaocdn.com/s/wftqDgVFZX": {
+      "github_path": "ob/doubao/d38b1bec7b07a2b8fd2f9eb5bd6e3f53284b2e66a2a955bc78a1c6cf53027776.jpg",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/d38b1bec7b07a2b8fd2f9eb5bd6e3f53284b2e66a2a955bc78a1c6cf53027776.jpg",
+      "sha256": "d38b1bec7b07a2b8fd2f9eb5bd6e3f53284b2e66a2a955bc78a1c6cf53027776",
+      "size": 98365
+    }
+  },
+  "version": 1
+}
