@@ -132,6 +132,12 @@
       "sha256": "4a9c03d067b28c6ad61dac606c9e88790cafca1a3921afaae1db91377d3f8ef7",
       "size": 1454786
     },
+    "https://aka.doubaocdn.com/s/VPgUMTz1Ud": {
+      "github_path": "ob/doubao/d6e18fdb86a0bb606cd27728d637934e6914191e3d287785851a4bd4f30d1746.webp",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/d6e18fdb86a0bb606cd27728d637934e6914191e3d287785851a4bd4f30d1746.webp",
+      "sha256": "d6e18fdb86a0bb606cd27728d637934e6914191e3d287785851a4bd4f30d1746",
+      "size": 221462
+    },
     "https://aka.doubaocdn.com/s/VhPTdQ0St0": {
       "github_path": "ob/doubao/c480f820758df8f427b9aa1c2efeb831a259bc47432d1a5a43f630b7a1372a45.webp",
       "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/c480f820758df8f427b9aa1c2efeb831a259bc47432d1a5a43f630b7a1372a45.webp",
@@ -150,6 +156,12 @@
       "sha256": "ed0a60bd0dde4c7235df152d78216014690aa053eae1e7a0ee58e87b72344d1b",
       "size": 881150
     },
+    "https://aka.doubaocdn.com/s/bNEhpJiMaO": {
+      "github_path": "ob/doubao/b280c16ab6902cde1a17d154340c860a7a8ecc7f98c7a0b5ce2f7815e367a343.webp",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/b280c16ab6902cde1a17d154340c860a7a8ecc7f98c7a0b5ce2f7815e367a343.webp",
+      "sha256": "b280c16ab6902cde1a17d154340c860a7a8ecc7f98c7a0b5ce2f7815e367a343",
+      "size": 189728
+    },
     "https://aka.doubaocdn.com/s/c5CdIfhRZE": {
       "github_path": "ob/doubao/eb4dd18ac6ce945b5e3ded5d20b0088ec163381fef0c20ca84c5170ddf72e65c.webp",
       "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/eb4dd18ac6ce945b5e3ded5d20b0088ec163381fef0c20ca84c5170ddf72e65c.webp",
@@ -161,6 +173,18 @@
       "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/734c44535b7c6e0fa9db3f48a5fae3d5bd3e228d2327aa0ce1d4584b986946ff.jpg",
       "sha256": "734c44535b7c6e0fa9db3f48a5fae3d5bd3e228d2327aa0ce1d4584b986946ff",
       "size": 5277879
+    },
+    "https://aka.doubaocdn.com/s/gGAZDcaSEq": {
+      "github_path": "ob/doubao/80c01e21a4f5e11c99a6e95aada762b1ce6c22448431cdbbf31ad76e427ce069.webp",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/80c01e21a4f5e11c99a6e95aada762b1ce6c22448431cdbbf31ad76e427ce069.webp",
+      "sha256": "80c01e21a4f5e11c99a6e95aada762b1ce6c22448431cdbbf31ad76e427ce069",
+      "size": 86732
+    },
+    "https://aka.doubaocdn.com/s/hFKUc5FtYb": {
+      "github_path": "ob/doubao/209bd331ca23acf54bc2c89eba7d57bbb412075e46fcb5f920373c3e98bf367c.webp",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/209bd331ca23acf54bc2c89eba7d57bbb412075e46fcb5f920373c3e98bf367c.webp",
+      "sha256": "209bd331ca23acf54bc2c89eba7d57bbb412075e46fcb5f920373c3e98bf367c",
+      "size": 185416
     },
     "https://aka.doubaocdn.com/s/kJvdkJ7kMO": {
       "github_path": "ob/doubao/a1e5476af19667143c3deb2bb560fc5f64065e566af71e0c584e72fc143b8af1.webp",
