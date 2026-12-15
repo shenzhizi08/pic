@@ -120,6 +120,12 @@
       "sha256": "d065542c45a6e35f72283256bf943dc851cadb7170104043f19f5b12b99cee20",
       "size": 319732
     },
+    "https://aka.doubaocdn.com/s/BI24REulKo": {
+      "github_path": "ob/doubao/1218d6da5829ed6c4655615ac1e7f3b9bc4bdf1686c790da7ec848ef8ff33afa.webp",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/1218d6da5829ed6c4655615ac1e7f3b9bc4bdf1686c790da7ec848ef8ff33afa.webp",
+      "sha256": "1218d6da5829ed6c4655615ac1e7f3b9bc4bdf1686c790da7ec848ef8ff33afa",
+      "size": 155872
+    },
     "https://aka.doubaocdn.com/s/FvCDe71GMt": {
       "github_path": "ob/doubao/63219bc8f6252c6f4d1cde67cc8e3ac4334c2713f64a0774cbd23896a88199c3.webp",
       "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/63219bc8f6252c6f4d1cde67cc8e3ac4334c2713f64a0774cbd23896a88199c3.webp",
@@ -293,6 +299,18 @@
       "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/56bef611e3fecaf672936f08fa832f3eaa893ee816d634a10ce8d58e28b829a3.webp",
       "sha256": "56bef611e3fecaf672936f08fa832f3eaa893ee816d634a10ce8d58e28b829a3",
       "size": 221208
+    },
+    "https://aka.doubaocdn.com/s/o9ZCUREfjC": {
+      "github_path": "ob/doubao/b121acc4e89fde41b1fddc7f3c7cdbdadbd8390e7a941900191dfd704593d10b.webp",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/b121acc4e89fde41b1fddc7f3c7cdbdadbd8390e7a941900191dfd704593d10b.webp",
+      "sha256": "b121acc4e89fde41b1fddc7f3c7cdbdadbd8390e7a941900191dfd704593d10b",
+      "size": 466566
+    },
+    "https://aka.doubaocdn.com/s/qK3IVsHS8F": {
+      "github_path": "ob/doubao/bdd9948222424a994a06f02ab690fc80ee6acbc9bfa10ac040f65cd87488371a.webp",
+      "github_url": "https://raw.githubusercontent.com/shenzhizi08/pic/main/ob/doubao/bdd9948222424a994a06f02ab690fc80ee6acbc9bfa10ac040f65cd87488371a.webp",
+      "sha256": "bdd9948222424a994a06f02ab690fc80ee6acbc9bfa10ac040f65cd87488371a",
+      "size": 1059214
     },
     "https://aka.doubaocdn.com/s/ssBt4gqpFr": {
       "github_path": "ob/doubao/82ff8b372750cfa8c1fd691b6f33764d13194e471edf6a4204c5fc8061b65db6.webp",
